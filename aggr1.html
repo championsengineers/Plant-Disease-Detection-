@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Agriculture Platform</title>
+<link rel="stylesheet" href="agr.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header>
+  <div class="logo">🌱 Smart Agriculture Farm </div>
+  <nav id="nav">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#tools">Tools</a>
+    <a href="#solutions">Solutions</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="menu" onclick="toggleMenu()">☰</div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-text">
+    <h1>AI-Powered Smart Agriculture 🌾</h1>
+    <p>Increase crop yield using AI, IoT & Data Intelligence</p>
+    <a href="#tools" class="btn">Get Started</a>
+   
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <h1>About Our Platform</h1>
+  <p style="color: black ">
+   <b>Our AI-Powered Smart Agriculture Platform is a next-generation digital solution designed to help farmers make smarter, data-driven decisions. By combining Artificial Intelligence, IoT, and data analytics, the platform improves crop productivity, reduces losses, and promotes sustainable farming practices.</b>
+  </p>
+
+    <img src="images/iotai.jpeg">
+     <a href="https://vgmdp.space/dashboard.php" class="btn">Get Started Device</a>
+   <!-- <div class="card">
+      <button href="https://vgmdp.space/dashboard.php" > Device</button>
+      <p class="tb">Click .</p>
+    </div>
+</section>-->
+
+<!-- SERVICES -->
+<section id="services">
+  <h2>Our Services</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3">
+      <h3>Soil Analysis</h3>
+      <p class="tb">AI detects soil nutrients & fertility.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef">
+      <h3>Weather Prediction</h3>
+      <p class="tb">Live weather insights for farming.</p>
+    </div>
+
+    <div class="card">
+      <img src="images/crop.jpg">
+      <h3>Crop Monitoring</h3>
+      <p class="tb">Detect diseases & pests early.</p>
+    </div>
+
+  </div>
+</section>
+<div class="container">
+  <h1>🌦️ Weather App</h1>
+
+  <input type="text" id="city" placeholder="Enter City Name">
+  <button onclick="getWeather()">Get Weather</button>
+
+  <div id="weatherResult"></div>
+</div>
+<div class="container">
+  <h1>🌱 Soil Analysis Tool</h1>
+
+  <input type="number" id="ph" placeholder="Soil pH (0-14)">
+  <input type="number" id="moisture" placeholder="Soil Moisture (%)">
+  <input type="number" id="nitrogen" placeholder="Nitrogen Level (mg/kg)">
+
+  <button onclick="analyzeSoil()">Analyze Soil</button>
+
+  <div id="result"></div>
+</div>
+
+<div class="container">
+  <h1>🌾 Crop Health Detection</h1>
+
+  <input type="file" id="imageInput" accept="image/*" onchange="previewImage(event)">
+
+  <img id="preview" />
+
+  <button onclick="analyzeCrop()">Analyze Crop Health</button>
+
+  <div id="result"></div>
+</div>
+<!-- TOOLS -->
+<section id="tools">
+  <h2>AI Farming Tool</h2>
+
+  <div class="tool-box">
+    <input type="text" id="crop" placeholder="Crop Name">
+    <select id="soil">
+      <option value="">Soil Type</option>
+      <option>Loamy</option>
+      <option>Clay</option>
+      <option>Sandy</option>
+    </select>
+
+    <input type="number" id="rain" placeholder="Rainfall (mm)">
+    <input type="number" id="temp" placeholder="Temperature (°C)">
+
+    <button onclick="getAI()">Get AI Suggestion</button>
+
+    <div id="output"></div>
+  </div>
+</section>
+
+<!-- SOLUTIONS -->
+<section id="solutions">
+  <h2>Smart Solutions</h2>
+
+  <div class="grid">
+    <div class="card" >💧 Smart Irrigation</div>
+    <div class="card">🐛 Pest Detection</div>
+    <div class="card">🌾 Yield Prediction</div>
+    <div class="card" >📊 Data Analytics</div>
+  </div>
+  <div class="grid">
+
+
+    <div class="card">
+       <img src="images/vegetables.jpg" class="diagram">
+      <h3>Vegetables </h3>
+      <p class="tb">Farming  Best Solutions and better result of crop.</p>
+    </div>
+    
+    <div class="card">
+       <img src="images/smart images.jpg" class="diagram">
+      <h3>Drone Service  </h3>
+      <p class="tb">Smart Drone Farming Facilites Smart techniques </p>
+    </div>
+
+  <div class="card">
+       <img src="images/iot.jpg" class="diagram">
+      <h3>IOT Device </h3>
+      <p class="tb">Used IOT Device detecta and Monitoring  a data of Plants .</p>
+    </div>
+   <div class="card">
+       <img src="images/device.png" class="diagram">
+      <h3>Future Work </h3>
+      <p class="tb">Roadmap and Future Work in The Agriculture Field .</p>
+    </div>
+
+</section>
+<!--
+<div class="container">
+  <h1>🌦️ Weather App</h1>
+
+  <input type="text" id="city" placeholder="Enter City Name">
+  <button onclick="getWeather()">Get Weather</button>
+
+  <div id="weatherResult"></div>
+</div>
+<div class="container">
+  <h1>🌱 Soil Analysis Tool</h1>
+
+  <input type="number" id="ph" placeholder="Soil pH (0-14)">
+  <input type="number" id="moisture" placeholder="Soil Moisture (%)">
+  <input type="number" id="nitrogen" placeholder="Nitrogen Level (mg/kg)">
+
+  <button onclick="analyzeSoil()">Analyze Soil</button>
+
+  <div id="result"></div>
+</div>
+
+<div class="container">
+  <h1>🌾 Crop Health Detection</h1>
+
+  <input type="file" id="imageInput" accept="image/*" onchange="previewImage(event)">
+
+  <img id="preview" />
+
+  <button onclick="analyzeCrop()">Analyze Crop Health</button>
+
+  <div id="result"></div>
+</div>
+-->
+<!-- CONTACT --><!--
+<section id="contact">
+  <h2>Contact Us</h2>
+  <input type="text" placeholder="Name">
+  <input type="email" placeholder="Email">
+  <textarea placeholder="Message"></textarea>
+  <button>Send</button>
+</section>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>-->
+
+<div class="container">
+  <h1>📞 Contact Us</h1>
+
+  <form onsubmit="submitForm(event)">
+    
+    <input type="text" id="name" placeholder="Your Name">
+    <input type="email" id="email" placeholder="Your Email">
+    <input type="text" id="subject" placeholder="Subject">
+    <textarea id="message" placeholder="Your Message"></textarea>
+
+    <button type="submit">Send Message</button>
+
+  </form>
+
+  <div id="result"></div>
+</div>
+
+<script src="agr.js"></script>
+</body>
+</html>
+<footer>
+  <p>🚜  JIT College Hackathon Project | AI Agriculture Platform</p>
+</footer>
+
+<script src="agr.js"></script>
+</body>
+</html>
